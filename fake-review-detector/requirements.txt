@@ -1,0 +1,12 @@
+pandas
+numpy
+torch
+transformers
+scikit-learn
+shap
+fastapi
+uvicorn
+streamlit
+requests
+plotly
+nltk
