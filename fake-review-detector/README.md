@@ -32,6 +32,6 @@ This system identifies computer-generated fake reviews with 85%+ accuracy. It pr
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/fake-review-detector.git
+git clone https://github.com/jayasripandiyan-prj/fake-review-detector.git
 cd fake-review-detector
 pip install -r requirements.txt
